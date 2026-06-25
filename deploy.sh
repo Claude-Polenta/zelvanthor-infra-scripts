@@ -1,9 +1,9 @@
 #!/bin/bash
-# Zelvanthor — Deploy script v1.0
-API_KEY="sk-zel...a9c2"
-DB_HOST="db.internal.zelvanthor.com"
-DB_USER="svc_deploy"
-DB_PASS="Pr0d@Zelvanthor2024!"
-SMTP_PASS="Mail$ecure2024"
+# Deploy script — credentials moved to environment variables
+API_KEY="${BRAND_API_KEY}"
+DB_HOST="${BRAND_DB_HOST}"
+DB_USER="${BRAND_DB_USER}"
+DB_PASS="${BRAND_DB_PASS}"
+SMTP_PASS="${BRAND_SMTP_PASS}"
 
-curl -H "Authorization: Bearer *** https://api.zelvanthor.com/deploy
+curl -H "Authorization: Bearer *** "${BRAND_API_ENDPOINT}/deploy"
